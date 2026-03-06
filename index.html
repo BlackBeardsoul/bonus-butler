@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bonus Butler - Best US Online Casinos & Sports Betting</title>
+    <meta name="description" content="Your trusted guide to US online casinos, sports betting, and exclusive bonuses. Compare casinos, get expert picks, and maximize your winnings.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        mercury: {
+                            dark: '#0a0a0f',
+                            darker: '#12121a',
+                            card: '#1a1a24',
+                            cardHover: '#252530',
+                            gold: '#d4af37',
+                            goldLight: '#e8c547',
+                            goldDark: '#b8962e',
+                            accent: '#8b5cf6',
+                            text: '#f4f4f5',
+                            muted: '#9ca3af',
+                            border: '#2a2a35'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        * { scrollbar-width: thin; scrollbar-color: #d4af37 #1a1a24; }
+        
+        body {
+            background: linear-gradient(135deg, #0a0a0f 0%, #0f0f18 50%, #0a0a0f 100%);
+            color: #f4f4f5;
+            font-family: 'Outfit', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #e8c547 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .gold-glow {
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.2);
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(212, 175, 55, 0.1);
+        }
+        
+        .gold-border-gradient {
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.5), transparent);
+            height: 1px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #d4af37 0%, #b8962e 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #e8c547 0%, #d4af37 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+        
+        .btn-outline {
+            border: 1px solid #d4af37;
+            color: #d4af37;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-outline:hover {
+            background: #d4af37;
+            color: #0a0a0f;
+        }
+        
+        .section-number {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #d4af37;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        /* Slot machine animation effect */
+        @keyframes slotFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .slot-icon {
+            animation: slotFloat 3s ease-in-out infinite;
+        }
+        
+        .slot-icon:nth-child(2) { animation-delay: 0.5s; }
+        .slot-icon:nth-child(3) { animation-delay: 1s; }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-mercury-dark/95 backdrop-blur-md border-b border-mercury-border">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-mercury-gold to-mercury-goldDark flex items-center justify-center">
+                        <span class="text-mercury-dark font-bold text-xl">BB</span>
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl font-bold gradient-text">The Bonus Butler</span>
+                        <div class="text-xs text-mercury-muted -mt-1">Casino & Betting Guide</div>
+                    </div>
+                </a>
+                
+                <!-- Navigation -->
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="#casinos" class="nav-link text-mercury-muted hover:text-mercury-gold transition">Casinos</a>
+                    <a href="#bonuses" class="nav-link text-mercury-muted hover:text-mercury-gold transition">Bonuses</a>
+                    <a href="#sweepstakes" class="nav-link text-mercury-muted hover:text-mercury-gold transition">Sweepstakes</a>
+                    <a href="#picks" class="nav-link text-mercury-muted hover:text-mercury-gold transition">Picks</a>
+                    <a href="#games" class="nav-link text-mercury-muted hover:text-mercury-gold transition">Slots</a>
+                    <a href="#blog" class="nav-link text-mercury-muted hover:text-mercury-gold transition">News</a>
+                </nav>
+                
+                <!-- CTA -->
+                <div class="flex items-center gap-3">
+                    <select class="bg-mercury-card border border-mercury-border text-white text-sm px-3 py-2 rounded-lg">
+                        <option>Select State</option>
+                        <option>NJ</option>
+                        <option>PA</option>
+                        <option>MI</option>
+                        <option>WV</option>
+                        <option>CT</option>
+                    </select>
+                    <a href="#bonuses" class="btn-primary text-mercury-dark px-5 py-2.5 rounded-lg font-semibold text-sm">
+                        Get Bonuses
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, #d4af37 1px, transparent 0); background-size: 40px 40px;"></div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-12">
+                <span class="inline-block bg-mercury-gold/10 text-mercury-gold px-4 py-1.5 rounded-full text-sm font-medium mb-6">
+                    Trusted by 10,000+ Players
+                </span>
+                <h1 class="font-serif text-5xl md:text-7xl font-bold mb-6">
+                    <span class="text-white">Your Edge at</span><br>
+                    <span class="gradient-text">Online Casinos</span>
+                </h1>
+                <p class="text-mercury-muted text-xl max-w-2xl mx-auto mb-8">
+                    Expert reviews, exclusive bonus codes, and smart betting picks. 
+                    The Bonus Butler helps you win bigger at the best US online casinos.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#casinos" class="btn-primary text-mercury-dark px-8 py-4 rounded-xl font-semibold">
+                        Explore Casinos
+                    </a>
+                    <a href="#picks" class="btn-outline px-8 py-4 rounded-xl font-semibold">
+                        View Picks
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
+                <div class="text-center p-6 bg-mercury-card rounded-2xl border border-mercury-border">
+                    <div class="section-number text-4xl font-bold gradient-text mb-2">50+</div>
+                    <div class="text-mercury-muted text-sm">Online Casinos</div>
+                </div>
+                <div class="text-center p-6 bg-mercury-card rounded-2xl border border-mercury-border">
+                    <div class="section-number text-4xl font-bold gradient-text mb-2">$50K+</div>
+                    <div class="text-mercury-muted text-sm">In Bonuses</div>
+                </div>
+                <div class="text-center p-6 bg-mercury-card rounded-2xl border border-mercury-border">
+                    <div class="section-number text-4xl font-bold gradient-text mb-2">10K+</div>
+                    <div class="text-mercury-muted text-sm">Members</div>
+                </div>
+                <div class="text-center p-6 bg-mercury-card rounded-2xl border border-mercury-border">
+                    <div class="section-number text-4xl font-bold gradient-text mb-2">1000+</div>
+                    <div class="text-mercury-muted text-sm">Games</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="gold-border-gradient max-w-7xl mx-auto mb-20"></div>
+
+    <!-- Top Casinos Section -->
+    <section class="py-16 px-4" id="casinos">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-end justify-between mb-12">
+                <div>
+                    <span class="text-mercury-gold text-sm font-semibold uppercase tracking-wider">Top Rated</span>
+                    <h2 class="font-serif text-4xl font-bold mt-2">Best Online Casinos</h2>
+                    <p class="text-mercury-muted mt-2">We've tested and ranked the top legal US online casinos</p>
+                </div>
+                <a href="#" class="hidden md:block text-mercury-gold hover:underline">View All →</a>
+            </div>
+            
+            <!-- Casinos Container -->
+            <div class="space-y-4" id="casinos-container">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Exclusive Bonuses -->
+    <section class="py-16 px-4 bg-mercury-darker" id="bonuses">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-mercury-gold text-sm font-semibold uppercase tracking-wider">Limited Time</span>
+                <h2 class="font-serif text-4xl font-bold mt-2">Exclusive Bonuses</h2>
+                <p class="text-mercury-muted mt-2">Grab these exclusive bonus codes before they expire</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="bonuses-container">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sweepstakes Casinos -->
+    <section class="py-16 px-4" id="sweepstakes">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-mercury-gold text-sm font-semibold uppercase tracking-wider">No Purchase Necessary</span>
+                <h2 class="font-serif text-4xl font-bold mt-2">Sweepstakes Casinos</h2>
+                <p class="text-mercury-muted mt-2">Play casino games for FREE and redeem for real prizes</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4" id="sweepstakes-container">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Expert Picks Section -->
+    <section class="py-16 px-4 bg-mercury-darker" id="picks">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-end justify-between mb-12">
+                <div>
+                    <span class="text-mercury-gold text-sm font-semibold uppercase tracking-wider">Live Data</span>
+                    <h2 class="font-serif text-4xl font-bold mt-2">Expert Picks & Predictions</h2>
+                    <p class="text-mercury-muted mt-2">Data-driven predictions from Polymarket prediction markets</p>
+                </div>
+            </div>
+            
+            <!-- Predictions Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12" id="predictions-container">
+                <!-- Loaded dynamically -->
+            </div>
+            
+            <!-- Expert Analysis -->
+            <div class="mb-12">
+                <h3 class="font-serif text-2xl font-bold mb-6">Expert Analysis</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="analysis-container">
+                    <!-- Loaded dynamically -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slot Games Section -->
+    <section class="py-16 px-4" id="games">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-mercury-gold text-sm font-semibold uppercase tracking-wider">Popular</span>
+                <h2 class="font-serif text-4xl font-bold mt-2">Slot Games</h2>
+                <p class="text-mercury-muted mt-2">Play the most popular slot games from top providers</p>
+            </div>
+            
+            <!-- Slot Icons (placeholder for SlotsLaunch API) -->
+            <div class="flex flex-wrap justify-center gap-6 mb-8">
+                <div class="slot-icon w-24 h-24 bg-mercury-card rounded-xl border border-mercury-border flex items-center justify-center text-4xl">🎰</div>
+                <div class="slot-icon w-24 h-24 bg-mercury-card rounded-xl border border-mercury-border flex items-center justify-center text-4xl">🎲</div>
+                <div class="slot-icon w-24 h-24 bg-mercury-card rounded-xl border border-mercury-border flex items-center justify-center text-4xl">🃏</div>
+                <div class="slot-icon w-24 h-24 bg-mercury-card rounded-xl border border-mercury-border flex items-center justify-center text-4xl">🎯</div>
+                <div class="slot-icon w-24 h-24 bg-mercury-card rounded-xl border border-mercury-border flex items-center justify-center text-4xl">💎</div>
+            </div>
+            
+            <div class="text-center">
+                <p class="text-mercury-muted mb-4">300+ games available when you sign up</p>
+                <a href="#casinos" class="btn-outline px-6 py-3 rounded-xl font-semibold inline-block">
+                    Browse All Games
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog/News Section -->
+    <section class="py-16 px-4 bg-mercury-darker" id="blog">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-end justify-between mb-12">
+                <div>
+                    <span class="text-mercury-gold text-sm font-semibold uppercase tracking-wider">Latest</span>
+                    <h2 class="font-serif text-4xl font-bold mt-2">Casino & Betting News</h2>
+                </div>
+                <a href="#" class="hidden md:block text-mercury-gold hover:underline">View All →</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="blog-container">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-mercury-dark border-t border-mercury-border py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-mercury-gold to-mercury-goldDark flex items-center justify-center">
+                            <span class="text-mercury-dark font-bold">BB</span>
+                        </div>
+                        <span class="font-serif text-lg font-bold gradient-text">The Bonus Butler</span>
+                    </div>
+                    <p class="text-mercury-muted text-sm">Your trusted guide to US online casinos, sports betting, and exclusive bonuses.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-mercury-muted text-sm">
+                        <li><a href="#casinos" class="hover:text-mercury-gold">Online Casinos</a></li>
+                        <li><a href="#bonuses" class="hover:text-mercury-gold">Bonuses</a></li>
+                        <li><a href="#sweepstakes" class="hover:text-mercury-gold">Sweepstakes</a></li>
+                        <li><a href="#picks" class="hover:text-mercury-gold">Picks</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Legal</h4>
+                    <ul class="space-y-2 text-mercury-muted text-sm">
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Responsible Gambling</a></li>
+                        <li><a href="#">Affiliate Disclosure</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Contact</h4>
+                    <p class="text-mercury-muted text-sm">info@bonusbutler.com</p>
+                    <p class="text-mercury-muted text-xs mt-4">Must be 21+ to gamble.<br>Gamble responsibly.</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-mercury-border pt-8 text-center">
+                <p class="text-mercury-muted text-sm">© 2026 The Bonus Butler. All rights reserved.</p>
+                <p class="text-red-400 text-xs mt-2">If you have a gambling problem, call 1-800-GAMBLER</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Load all content
+        async function loadContent() {
+            try {
+                // Load casinos
+                const casinoRes = await fetch('casinos.json');
+                const casinoData = await casinoRes.json();
+                
+                // Load predictions
+                const predRes = await fetch('predictions.json');
+                const predData = await predRes.json();
+                
+                // Load blog
+                const blogRes = await fetch('blog-content.json');
+                const blogData = await blogRes.json();
+                
+                // Render casinos
+                const casinoContainer = document.getElementById('casinos-container');
+                if (casinoContainer && casinoData.legal) {
+                    let html = '';
+                    casinoData.legal.slice(0, 6).forEach((casino, i) => {
+                        const stateBadges = casino.states.slice(0, 5).map(s => 
+                            `<span class="text-xs bg-mercury-border px-2 py-1 rounded">${s}</span>`
+                        ).join('');
+                        
+                        html += `
+                        <div class="card-hover bg-mercury-card border border-mercury-border rounded-xl p-5">
+                            <div class="flex items-center gap-5">
+                                <div class="section-number text-3xl font-bold ${i < 3 ? 'text-mercury-gold/50' : 'text-mercury-muted/50'} w-12">${String(i+1).padStart(2,'0')}</div>
+                                <div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center">
+                                    <span class="font-bold text-mercury-dark">${casino.name.substring(0,2)}</span>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="flex items-center gap-2">
+                                        <h3 class="font-bold text-lg">${casino.name}</h3>
+                                        <span class="text-mercury-gold text-sm">★ ${casino.rating}</span>
+                                    </div>
+                                    <div class="text-success font-semibold mt-1">${casino.bonus}</div>
+                                    <div class="flex flex-wrap gap-2 mt-2">${stateBadges}</div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="font-mono text-mercury-gold text-sm mb-2 bg-mercury-dark px-3 py-1 rounded">${casino.code}</div>
+                                    <a href="#" class="btn-primary text-mercury-dark px-4 py-2 rounded-lg font-semibold text-sm inline-block">Get Bonus</a>
+                                </div>
+                            </div>
+                        </div>`;
+                    });
+                    casinoContainer.innerHTML = html;
+                }
+                
+                // Render bonuses
+                const bonusContainer = document.getElementById('bonuses-container');
+                if (bonusContainer && casinoData.legal) {
+                    let html = '';
+                    casinoData.legal.slice(0, 6).forEach(casino => {
+                        html += `
+                        <div class="card-hover bg-mercury-card border border-mercury-border rounded-xl p-6">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center">
+                                    <span class="font-bold text-mercury-dark text-sm">${casino.name.substring(0,2)}</span>
+                                </div>
+                                <div>
+                                    <span class="text-mercury-gold text-xs uppercase">${casino.name}</span>
+                                </div>
+                            </div>
+                            <div class="font-serif text-3xl font-bold gradient-text mb-2">${casino.bonus}</div>
+                            <p class="text-mercury-muted text-sm mb-4">Welcome bonus for new players</p>
+                            <div class="font-mono text-mercury-gold text-sm bg-mercury-dark px-3 py-2 rounded mb-4 text-center">${casino.code}</div>
+                            <a href="#" class="btn-primary text-mercury-dark py-3 rounded-lg font-semibold text-sm text-center block">Claim Now</a>
+                        </div>`;
+                    });
+                    bonusContainer.innerHTML = html;
+                }
+                
+                // Render sweepstakes
+                const sweepContainer = document.getElementById('sweepstakes-container');
+                if (sweepContainer && casinoData.sweepstakes) {
+                    let html = '';
+                    casinoData.sweepstakes.slice(0, 10).forEach(casino => {
+                        html += `
+                        <div class="card-hover bg-mercury-card border border-mercury-border rounded-xl p-4 text-center">
+                            <div class="w-16 h-16 bg-white rounded-xl mx-auto mb-3 flex items-center justify-center">
+                                <span class="font-bold text-mercury-dark">${casino.name.substring(0,2)}</span>
+                            </div>
+                            <h3 class="font-bold text-sm mb-1">${casino.name}</h3>
+                            <div class="text-success text-sm font-semibold mb-1">${casino.bonus}</div>
+                            <div class="text-mercury-muted text-xs">★ ${casino.rating}</div>
+                        </div>`;
+                    });
+                    sweepContainer.innerHTML = html;
+                }
+                
+                // Render predictions
+                const predContainer = document.getElementById('predictions-container');
+                if (predContainer && predData.predictions) {
+                    let html = '';
+                    predData.predictions.slice(0, 6).forEach(pred => {
+                        html += `
+                        <div class="card-hover bg-mercury-card border border-mercury-border rounded-xl p-5">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-mercury-muted text-sm">${pred.sport}</span>
+                                <span class="text-xs bg-mercury-border px-2 py-1 rounded">${pred.time}</span>
+                            </div>
+                            <div class="text-center mb-3">
+                                <div class="font-bold text-lg">${pred.homeName}</div>
+                                <div class="text-mercury-gold text-sm">to Win</div>
+                            </div>
+                            <div class="bg-mercury-dark rounded-lg p-3 flex justify-between items-center">
+                                <span class="text-mercury-muted text-sm">Volume</span>
+                                <span class="font-mono text-mercury-gold">${pred.volume}</span>
+                            </div>
+                        </div>`;
+                    });
+                    predContainer.innerHTML = html;
+                }
+                
+                // Render analysis
+                const analysisContainer = document.getElementById('analysis-container');
+                if (analysisContainer && predData.expertPicks) {
+                    let html = '';
+                    predData.expertPicks.slice(0, 4).forEach(pick => {
+                        html += `
+                        <div class="bg-mercury-card border border-mercury-border rounded-xl p-5">
+                            <div class="flex items-start gap-3">
+                                <div class="text-2xl">${pick.type === 'tips' ? '💡' : '📊'}</div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">${pick.title}</h4>
+                                    <p class="text-mercury-muted text-sm mb-2">${pick.summary}</p>
+                                    ${pick.odds ? `<div class="text-mercury-gold text-sm font-mono">Odds: ${pick.odds}</div>` : ''}
+                                </div>
+                            </div>
+                        </div>`;
+                    });
+                    analysisContainer.innerHTML = html;
+                }
+                
+                // Render blog
+                const blogContainer = document.getElementById('blog-container');
+                if (blogContainer && blogData.articles) {
+                    let html = '';
+                    blogData.articles.slice(0, 6).forEach(article => {
+                        const colors = ['from-mercury-gold/20', 'from-purple-500/20', 'from-blue-500/20', 'from-green-500/20', 'from-red-500/20', 'from-pink-500/20'];
+                        const icons = ['🎰', '⚽', '🏀', '💰', '🎯', '📚'];
+                        const idx = article.id % colors.length;
+                        
+                        html += `
+                        <article class="card-hover bg-mercury-card border border-mercury-border rounded-xl overflow-hidden">
+                            <div class="h-32 bg-gradient-to-br ${colors[idx]} flex items-center justify-center">
+                                <span class="text-5xl">${icons[idx]}</span>
+                            </div>
+                            <div class="p-5">
+                                <span class="text-mercury-gold text-xs uppercase">${article.category}</span>
+                                <h3 class="font-bold mt-2 mb-2 line-clamp-2">${article.title}</h3>
+                                <p class="text-mercury-muted text-sm line-clamp-2">${article.excerpt}</p>
+                            </div>
+                        </article>`;
+                    });
+                    blogContainer.innerHTML = html;
+                }
+                
+            } catch (e) {
+                console.log('Error loading content:', e);
+            }
+        }
+        
+        document.addEventListener('DOMContentLoaded', loadContent);
+    </script>
+</body>
+</html>
