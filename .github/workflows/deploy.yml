@@ -1,4 +1,4 @@
-# GitHub Actions workflow to deploy site and update content
+# Bonus Butler
 name: Deploy Site
 
 on:
