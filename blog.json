@@ -1,0 +1,86 @@
+{
+  "lastUpdated": "2026-03-04T16:30:00Z",
+  "articles": [
+    {
+      "id": 1,
+      "title": "Edward Thorp: How a Professor Beat the Casinos at Blackjack",
+      "category": "Legend",
+      "excerpt": "The mathematics professor who invented card counting and beat casinos worldwide...",
+      "image": "casino floor stock.png",
+      "date": "September 17, 2025",
+      "slug": "edward-thorp"
+    },
+    {
+      "id": 2,
+      "title": "Billy Walters: The Legacy of Sports Betting's Sharpest Mind",
+      "category": "Sports Betting",
+      "excerpt": "The gambler who built a $100M-$250M empire and beat Vegas for decades...",
+      "image": "bonus blog.png",
+      "date": "September 20, 2025",
+      "slug": "billy-walters"
+    },
+    {
+      "id": 3,
+      "title": "First Casino in Las Vegas: Three Origins, One Myth",
+      "category": "History",
+      "excerpt": "The surprising truth about which casino truly opened first in Sin City...",
+      "image": "vip.jpg",
+      "date": "September 19, 2025",
+      "slug": "first-casino-las-vegas"
+    },
+    {
+      "id": 4,
+      "title": "Best Pragmatic Play Slots – Review & Top Picks",
+      "category": "Slots Review",
+      "excerpt": "We tested the top Pragmatic Play slots and ranked them by payout potential...",
+      "image": "slots image.png",
+      "date": "October 2, 2025",
+      "slug": "pragmatic-play-slots"
+    },
+    {
+      "id": 5,
+      "title": "Beaches, Blackjack & Baccarat: Casino Gambling by the Sea",
+      "category": "Travel",
+      "excerpt": "Combine your beach vacation with world-class casino action...",
+      "image": "live dealer.png",
+      "date": "September 29, 2025",
+      "slug": "atlantic-city-casinos"
+    },
+    {
+      "id": 6,
+      "title": "How to Maximize Your Welcome Bonus in 2026",
+      "category": "Strategy",
+      "excerpt": "Learn the best strategies to make the most of your casino welcome bonus...",
+      "image": "poker room.png",
+      "date": "March 4, 2026",
+      "slug": "welcome-bonus-strategy"
+    },
+    {
+      "id": 7,
+      "title": "Zeljko Ranogajec: The Phantom Who Turned Price Into Profit",
+      "category": "Legend",
+      "excerpt": "Chasing the money ghost through paper trails, pools, and probability...",
+      "image": "casino floor stock.png",
+      "date": "October 2, 2025",
+      "slug": "zeljko-ranogajec"
+    },
+    {
+      "id": 8,
+      "title": "Alan Woods: The Man Who Turned Math into Millions",
+      "category": "Legend",
+      "excerpt": "How a mathematician partnered with Bill Benter to crack the horse racing code...",
+      "image": "bonus blog.png",
+      "date": "September 18, 2025",
+      "slug": "alan-woods"
+    },
+    {
+      "id": 9,
+      "title": "Barcrest Online Slots: 50+ Years of British Excellence",
+      "category": "Slots Review",
+      "excerpt": "The British slot machine company that's been making players smile since 1968...",
+      "image": "slots image.png",
+      "date": "September 30, 2025",
+      "slug": "barcrest-slots"
+    }
+  ]
+}

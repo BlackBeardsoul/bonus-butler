@@ -1,0 +1,31 @@
+# GitHub Actions workflow to auto-update betting content daily
+# Save as: .github/workflows/update-predictions.yml
+
+name: Update Betting Content
+
+on:
+  schedule:
+    # Run every 6 hours for fresh odds
+    - cron: '0 */6 * * *'
+  workflow_dispatch:  # Manual trigger
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+      
+      - name: Run content scraper
+        run: node scrape-content.js
+      
+      - name: Commit and push
+        uses: stefanzweifel/git-auto-commit-action@v4
+        with:
+          commit_message: "Auto-update betting predictions $(date +'%Y-%m-%d %H:%M')"
+          file_pattern: "predictions.json"
